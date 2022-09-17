@@ -13,5 +13,6 @@
 11. C++ static fields work, but are not GC safe. Consider a SafePtr, or a form of gc-aware allocation.
 12. Try to avoid making value types (why do you need to?)
 13. All C# defined fields in a custom type are GC safe, fields that are not C# fields are not GC safe.
+14. Remember to call the base constructors on your inherited types (they are NOT implicitly called in your ctor).
 
 There will be more
